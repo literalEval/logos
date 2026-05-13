@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="12" cy="12" r="11" fill="none" stroke="#F55036" stroke-width="2" />
+      <text
+        x="12"
+        y="12"
+        text-anchor="middle"
+        dominant-baseline="central"
+        fill="#F55036"
+        font-size="14"
+        font-weight="700"
+        font-family="Inter, sans-serif"
+      >
+        G
+      </text>
+    </svg>
